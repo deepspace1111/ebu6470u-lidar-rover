@@ -1,0 +1,4 @@
+* text=auto eol=lf
+block2-motor-control/Drivers/** -text !eol
+block3-sensor-telemetry/Drivers/STM32F4xx_HAL_Driver/** -text !eol
+block4-rtos-navigation/ThirdParty/** -text !eol

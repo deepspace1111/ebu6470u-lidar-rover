@@ -1,0 +1,4 @@
+host/build/*.exe
+host/build/*.log
+*.o
+*.obj

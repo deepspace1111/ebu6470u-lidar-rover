@@ -1,0 +1,8 @@
+Objects/
+Listings/
+*.log
+disasm.txt
+*.uvguix.*
+*.log
+build_out.txt
+flash_out.txt

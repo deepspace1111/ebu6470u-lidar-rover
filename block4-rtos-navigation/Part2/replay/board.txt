@@ -1,0 +1,302 @@
+C1 ht=7174 tc=7173 valid=2568153 scans=5765 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1168 max_parse_us=3840
+IMU samples_s=100 irq=65902 missed=0 faults=0 heading_cdeg=-687 ready=1 max_gap_ms=10 max_read_us=2945 BT bytes_s=600 frames=13168 busy=0 errors=0
+RTOS tick=659000 hal_tick=659003 stack_free_bytes imu=588 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=0 state=IDLE x_mm=0 y_mm=0 points=0/0 cycles=65905 max_gap_ms=15
+NAV_RX accepted=0 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13181 updates=1414 blocks=1694 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7186 tc=7186 valid=2572587 scans=5775 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1168 max_parse_us=3840
+IMU samples_s=100 irq=66002 missed=0 faults=0 heading_cdeg=-690 ready=1 max_gap_ms=10 max_read_us=2945 BT bytes_s=600 frames=13188 busy=0 errors=0
+RTOS tick=660000 hal_tick=660003 stack_free_bytes imu=588 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=0 state=IDLE x_mm=0 y_mm=0 points=0/0 cycles=66005 max_gap_ms=15
+NAV_RX accepted=0 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13201 updates=1419 blocks=1700 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7199 tc=7198 valid=2577000 scans=5785 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25498 max_copy_latency_us=1168 max_parse_us=3840
+IMU samples_s=100 irq=66102 missed=0 faults=0 heading_cdeg=-692 ready=1 max_gap_ms=10 max_read_us=2945 BT bytes_s=597 frames=13208 busy=0 errors=0
+>> COM14 TARGET 0.00 0.00
+RTOS tick=661004 hal_tick=661006 stack_free_bytes imu=588 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=0 state=IDLE x_mm=0 y_mm=0 points=0/0 cycles=66105 max_gap_ms=15
+NAV_RX accepted=0 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13221 updates=1421 blocks=1702 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7211 tc=7210 valid=2581268 scans=5795 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24674 max_copy_latency_us=1312 max_parse_us=3840
+IMU samples_s=99 irq=66202 missed=0 faults=0 heading_cdeg=-694 ready=1 max_gap_ms=10 max_read_us=2945 BT bytes_s=602 frames=13228 busy=0 errors=0
+RTOS tick=662000 hal_tick=662003 stack_free_bytes imu=588 lidar=1228 bt=556 report=924
+NAV id=1 state=READY x_mm=0 y_mm=0 waypoints=0
+TRACK mode=SIM id=1 state=ARRIVED x_mm=0 y_mm=0 points=0/0 cycles=66205 max_gap_ms=15
+NAV_RX accepted=1 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13241 updates=1424 blocks=1711 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+>> COM14 TARGET 0.00 1.40
+C1 ht=7223 tc=7223 valid=2585690 scans=5805 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3840
+IMU samples_s=100 irq=66302 missed=0 faults=0 heading_cdeg=-695 ready=1 max_gap_ms=10 max_read_us=2979 BT bytes_s=600 frames=13248 busy=0 errors=0
+RTOS tick=663000 hal_tick=663003 stack_free_bytes imu=588 lidar=1228 bt=556 report=924
+NAV id=2 state=READY x_mm=0 y_mm=1400 waypoints=14
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=184 points=1/14 cycles=66305 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13261 updates=1442 blocks=1752 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7236 tc=7235 valid=2590109 scans=5815 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3840
+IMU samples_s=100 irq=66402 missed=0 faults=0 heading_cdeg=-697 ready=1 max_gap_ms=10 max_read_us=2979 BT bytes_s=600 frames=13268 busy=0 errors=0
+RTOS tick=664000 hal_tick=664003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=384 points=3/14 cycles=66405 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13281 updates=1462 blocks=1793 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7248 tc=7248 valid=2594538 scans=5825 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3845
+IMU samples_s=100 irq=66502 missed=0 faults=0 heading_cdeg=-700 ready=1 max_gap_ms=10 max_read_us=2979 BT bytes_s=600 frames=13288 busy=0 errors=0
+RTOS tick=665000 hal_tick=665003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=584 points=5/14 cycles=66505 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13301 updates=1482 blocks=1837 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7260 tc=7260 valid=2598769 scans=5835 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24576 max_copy_latency_us=1313 max_parse_us=3845
+IMU samples_s=100 irq=66602 missed=0 faults=0 heading_cdeg=-702 ready=1 max_gap_ms=10 max_read_us=3285 BT bytes_s=600 frames=13308 busy=0 errors=0
+RTOS tick=666000 hal_tick=666003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=784 points=7/14 cycles=66605 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13321 updates=1503 blocks=1880 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7273 tc=7272 valid=2603204 scans=5845 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=66702 missed=0 faults=0 heading_cdeg=-704 ready=1 max_gap_ms=10 max_read_us=3285 BT bytes_s=600 frames=13328 busy=0 errors=0
+RTOS tick=667000 hal_tick=667003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=984 points=9/14 cycles=66705 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13341 updates=1522 blocks=1921 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7285 tc=7285 valid=2607641 scans=5855 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=66802 missed=0 faults=0 heading_cdeg=-706 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13348 busy=0 errors=0
+RTOS tick=668000 hal_tick=668003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=1184 points=11/14 cycles=66805 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13361 updates=1543 blocks=1949 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7298 tc=7297 valid=2612068 scans=5865 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=66902 missed=0 faults=0 heading_cdeg=-708 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13368 busy=0 errors=0
+RTOS tick=669000 hal_tick=669003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=TRACKING x_mm=0 y_mm=1384 points=13/14 cycles=66905 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13381 updates=1563 blocks=1973 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+C1 ht=7310 tc=7309 valid=2616308 scans=5874 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24576 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67002 missed=0 faults=0 heading_cdeg=-710 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13388 busy=0 errors=0
+RTOS tick=670000 hal_tick=670003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=2 state=ARRIVED x_mm=0 y_mm=1396 points=14/14 cycles=67005 max_gap_ms=15
+NAV_RX accepted=2 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13401 updates=1567 blocks=1981 faults=0 max_gap_ms=56 i2c_wait_us=5110 i2c_hold_us=8214
+>> COM14 TARGET 0.00 0.00
+C1 ht=7322 tc=7322 valid=2620759 scans=5884 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25574 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=99 irq=67102 missed=0 faults=0 heading_cdeg=-712 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=599 frames=13408 busy=0 errors=0
+RTOS tick=671001 hal_tick=671003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=3 state=READY x_mm=0 y_mm=0 waypoints=14
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=1208 points=1/14 cycles=67105 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13421 updates=1586 blocks=2011 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7335 tc=7334 valid=2625209 scans=5894 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25625 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67202 missed=0 faults=0 heading_cdeg=-714 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13428 busy=0 errors=0
+RTOS tick=672000 hal_tick=672003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=1008 points=3/14 cycles=67205 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13441 updates=1606 blocks=2037 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7347 tc=7347 valid=2629653 scans=5905 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67302 missed=0 faults=0 heading_cdeg=-716 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13448 busy=0 errors=0
+RTOS tick=673000 hal_tick=673003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=808 points=5/14 cycles=67305 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13461 updates=1625 blocks=2080 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7360 tc=7359 valid=2634082 scans=5915 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25574 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=99 irq=67402 missed=0 faults=0 heading_cdeg=-718 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=599 frames=13468 busy=0 errors=0
+RTOS tick=674001 hal_tick=674004 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=608 points=7/14 cycles=67405 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13481 updates=1645 blocks=2122 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7372 tc=7371 valid=2638335 scans=5924 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67502 missed=0 faults=0 heading_cdeg=-719 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13488 busy=0 errors=0
+RTOS tick=675000 hal_tick=675003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=408 points=9/14 cycles=67505 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13501 updates=1666 blocks=2164 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7384 tc=7384 valid=2642783 scans=5934 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67602 missed=0 faults=0 heading_cdeg=-721 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13508 busy=0 errors=0
+RTOS tick=676000 hal_tick=676003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=208 points=11/14 cycles=67605 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13521 updates=1685 blocks=2206 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7397 tc=7396 valid=2647221 scans=5944 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67702 missed=0 faults=0 heading_cdeg=-723 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13528 busy=0 errors=0
+RTOS tick=677000 hal_tick=677003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=TRACKING x_mm=0 y_mm=8 points=13/14 cycles=67705 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13541 updates=1705 blocks=2240 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7409 tc=7409 valid=2651660 scans=5954 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67802 missed=0 faults=0 heading_cdeg=-726 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13548 busy=0 errors=0
+RTOS tick=678000 hal_tick=678003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=3 state=ARRIVED x_mm=0 y_mm=4 points=14/14 cycles=67805 max_gap_ms=15
+NAV_RX accepted=3 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13561 updates=1709 blocks=2251 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+>> COM14 TARGET -0.70 0.70
+C1 ht=7422 tc=7421 valid=2656075 scans=5964 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25498 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=67902 missed=0 faults=0 heading_cdeg=-727 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=597 frames=13568 busy=0 errors=0
+RTOS tick=679004 hal_tick=679007 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=4 state=READY x_mm=-700 y_mm=700 waypoints=10
+TRACK mode=SIM id=4 state=TRACKING x_mm=-188 y_mm=192 points=2/10 cycles=67905 max_gap_ms=15
+NAV_RX accepted=4 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13581 updates=1728 blocks=2304 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7434 tc=7433 valid=2660341 scans=5974 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24674 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=99 irq=68002 missed=0 faults=0 heading_cdeg=-730 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=602 frames=13588 busy=0 errors=0
+RTOS tick=680000 hal_tick=680003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=4 state=TRACKING x_mm=-388 y_mm=392 points=5/10 cycles=68005 max_gap_ms=15
+NAV_RX accepted=4 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13601 updates=1747 blocks=2351 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7446 tc=7446 valid=2664759 scans=5984 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=68102 missed=0 faults=0 heading_cdeg=-731 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13608 busy=0 errors=0
+RTOS tick=681000 hal_tick=681003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=4 state=TRACKING x_mm=-588 y_mm=592 points=8/10 cycles=68105 max_gap_ms=15
+NAV_RX accepted=4 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13621 updates=1767 blocks=2394 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7459 tc=7458 valid=2669196 scans=5994 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=3895
+IMU samples_s=100 irq=68202 missed=0 faults=0 heading_cdeg=-733 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13628 busy=0 errors=0
+RTOS tick=682000 hal_tick=682003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=4 state=ARRIVED x_mm=-696 y_mm=700 points=10/10 cycles=68205 max_gap_ms=15
+NAV_RX accepted=4 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13641 updates=1780 blocks=2425 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+>> COM14 TARGET 0.00 0.00
+C1 ht=7471 tc=7471 valid=2673635 scans=6004 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25548 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68302 missed=0 faults=0 heading_cdeg=-734 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=598 frames=13648 busy=0 errors=0
+RTOS tick=683002 hal_tick=683005 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=5 state=READY x_mm=0 y_mm=0 waypoints=10
+TRACK mode=SIM id=5 state=TRACKING x_mm=-510 y_mm=514 points=2/10 cycles=68305 max_gap_ms=15
+NAV_RX accepted=5 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13661 updates=1799 blocks=2474 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7483 tc=7483 valid=2677909 scans=6014 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24625 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=99 irq=68402 missed=0 faults=0 heading_cdeg=-736 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=601 frames=13668 busy=0 errors=0
+RTOS tick=684000 hal_tick=684003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=5 state=TRACKING x_mm=-310 y_mm=314 points=5/10 cycles=68405 max_gap_ms=15
+NAV_RX accepted=5 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13681 updates=1819 blocks=2518 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7496 tc=7495 valid=2682333 scans=6024 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68502 missed=0 faults=0 heading_cdeg=-738 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13688 busy=0 errors=0
+RTOS tick=685000 hal_tick=685003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=5 state=TRACKING x_mm=-110 y_mm=114 points=8/10 cycles=68505 max_gap_ms=15
+NAV_RX accepted=5 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13701 updates=1838 blocks=2561 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7508 tc=7508 valid=2686776 scans=6034 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68602 missed=0 faults=0 heading_cdeg=-739 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13708 busy=0 errors=0
+RTOS tick=686000 hal_tick=686003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=5 state=ARRIVED x_mm=0 y_mm=4 points=10/10 cycles=68605 max_gap_ms=15
+NAV_RX accepted=5 invalid=0 rx_faults=0 cmd_drops=0
+>> COM14 TARGET 0.70 -0.70
+OLED ready=1 runs=13721 updates=1850 blocks=2597 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7521 tc=7520 valid=2691222 scans=6044 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68702 missed=0 faults=0 heading_cdeg=-741 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13728 busy=0 errors=0
+RTOS tick=687000 hal_tick=687003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=6 state=READY x_mm=700 y_mm=-700 waypoints=10
+TRACK mode=SIM id=6 state=TRACKING x_mm=190 y_mm=-186 points=2/10 cycles=68705 max_gap_ms=15
+NAV_RX accepted=6 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13741 updates=1869 blocks=2665 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7533 tc=7532 valid=2695428 scans=6054 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24576 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68802 missed=0 faults=0 heading_cdeg=-743 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13748 busy=0 errors=0
+RTOS tick=688000 hal_tick=688003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=6 state=TRACKING x_mm=390 y_mm=-386 points=5/10 cycles=68805 max_gap_ms=15
+NAV_RX accepted=6 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13761 updates=1890 blocks=2711 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7545 tc=7545 valid=2699846 scans=6064 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=68902 missed=0 faults=0 heading_cdeg=-745 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13768 busy=0 errors=0
+RTOS tick=689000 hal_tick=689003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=6 state=TRACKING x_mm=590 y_mm=-586 points=8/10 cycles=68905 max_gap_ms=15
+NAV_RX accepted=6 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13781 updates=1910 blocks=2757 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7558 tc=7557 valid=2704261 scans=6074 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=69002 missed=0 faults=0 heading_cdeg=-747 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13788 busy=0 errors=0
+RTOS tick=690000 hal_tick=690003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=6 state=ARRIVED x_mm=700 y_mm=-696 points=10/10 cycles=69005 max_gap_ms=15
+NAV_RX accepted=6 invalid=0 rx_faults=0 cmd_drops=0
+>> COM14 TARGET 0.00 0.00
+OLED ready=1 runs=13801 updates=1922 blocks=2788 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7570 tc=7570 valid=2708679 scans=6084 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4040
+IMU samples_s=100 irq=69102 missed=0 faults=0 heading_cdeg=-749 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13808 busy=0 errors=0
+RTOS tick=691000 hal_tick=691003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=7 state=READY x_mm=0 y_mm=0 waypoints=10
+TRACK mode=SIM id=7 state=TRACKING x_mm=506 y_mm=-502 points=2/10 cycles=69105 max_gap_ms=15
+NAV_RX accepted=7 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13821 updates=1941 blocks=2841 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7583 tc=7582 valid=2713112 scans=6094 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25574 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=99 irq=69202 missed=0 faults=0 heading_cdeg=-749 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=599 frames=13828 busy=0 errors=0
+RTOS tick=692001 hal_tick=692004 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=7 state=TRACKING x_mm=306 y_mm=-302 points=5/10 cycles=69205 max_gap_ms=15
+NAV_RX accepted=7 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13841 updates=1961 blocks=2888 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7595 tc=7594 valid=2717342 scans=6104 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69302 missed=0 faults=0 heading_cdeg=-752 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13848 busy=0 errors=0
+RTOS tick=693000 hal_tick=693003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=7 state=TRACKING x_mm=106 y_mm=-102 points=8/10 cycles=69305 max_gap_ms=15
+NAV_RX accepted=7 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13861 updates=1982 blocks=2937 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7607 tc=7607 valid=2721747 scans=6114 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69402 missed=0 faults=0 heading_cdeg=-754 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13868 busy=0 errors=0
+RTOS tick=694000 hal_tick=694003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=7 state=ARRIVED x_mm=4 y_mm=0 points=10/10 cycles=69405 max_gap_ms=15
+>> COM14 TARGET 0.70 0.70
+NAV_RX accepted=7 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13881 updates=1994 blocks=2979 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7620 tc=7619 valid=2726183 scans=6124 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69502 missed=0 faults=0 heading_cdeg=-756 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13888 busy=0 errors=0
+RTOS tick=695000 hal_tick=695003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=8 state=READY x_mm=700 y_mm=700 waypoints=10
+TRACK mode=SIM id=8 state=TRACKING x_mm=198 y_mm=194 points=2/10 cycles=69505 max_gap_ms=15
+NAV_RX accepted=8 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13901 updates=2013 blocks=3045 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7632 tc=7632 valid=2730615 scans=6134 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69602 missed=0 faults=0 heading_cdeg=-758 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13908 busy=0 errors=0
+RTOS tick=696000 hal_tick=696003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=8 state=TRACKING x_mm=398 y_mm=394 points=5/10 cycles=69605 max_gap_ms=15
+NAV_RX accepted=8 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13921 updates=2033 blocks=3090 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7644 tc=7644 valid=2734850 scans=6143 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24576 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69702 missed=0 faults=0 heading_cdeg=-760 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13928 busy=0 errors=0
+RTOS tick=697000 hal_tick=697003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=8 state=TRACKING x_mm=598 y_mm=594 points=8/10 cycles=69705 max_gap_ms=15
+NAV_RX accepted=8 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13941 updates=2053 blocks=3138 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+C1 ht=7657 tc=7656 valid=2739270 scans=6153 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69802 missed=0 faults=0 heading_cdeg=-762 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13948 busy=0 errors=0
+RTOS tick=698000 hal_tick=698003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=8 state=ARRIVED x_mm=700 y_mm=696 points=10/10 cycles=69805 max_gap_ms=15
+NAV_RX accepted=8 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13961 updates=2066 blocks=3166 faults=0 max_gap_ms=56 i2c_wait_us=5451 i2c_hold_us=8214
+>> COM14 TARGET 0.00 0.00
+C1 ht=7669 tc=7669 valid=2743681 scans=6163 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=69902 missed=0 faults=0 heading_cdeg=-764 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13968 busy=0 errors=0
+RTOS tick=699000 hal_tick=699003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=9 state=READY x_mm=0 y_mm=0 waypoints=10
+TRACK mode=SIM id=9 state=TRACKING x_mm=514 y_mm=510 points=2/10 cycles=69905 max_gap_ms=15
+NAV_RX accepted=9 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=13981 updates=2085 blocks=3217 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+C1 ht=7682 tc=7681 valid=2748082 scans=6173 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=70002 missed=0 faults=0 heading_cdeg=-766 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=13988 busy=0 errors=0
+RTOS tick=700000 hal_tick=700003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=9 state=TRACKING x_mm=314 y_mm=310 points=5/10 cycles=70005 max_gap_ms=15
+NAV_RX accepted=9 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=14001 updates=2104 blocks=3260 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+C1 ht=7694 tc=7694 valid=2752489 scans=6183 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25548 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=70102 missed=0 faults=0 heading_cdeg=-767 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=598 frames=14008 busy=0 errors=0
+RTOS tick=701002 hal_tick=701005 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=9 state=TRACKING x_mm=114 y_mm=110 points=8/10 cycles=70105 max_gap_ms=15
+NAV_RX accepted=9 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=14021 updates=2124 blocks=3303 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+C1 ht=7706 tc=7706 valid=2756731 scans=6193 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=24625 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=99 irq=70202 missed=0 faults=0 heading_cdeg=-769 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=601 frames=14028 busy=0 errors=0
+RTOS tick=702000 hal_tick=702003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=9 state=ARRIVED x_mm=4 y_mm=0 points=10/10 cycles=70205 max_gap_ms=15
+NAV_RX accepted=9 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=14041 updates=2137 blocks=3348 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+>> COM14 TARGET 1.20 0.00
+C1 ht=7719 tc=7718 valid=2761157 scans=6203 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=70302 missed=0 faults=0 heading_cdeg=-770 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=14048 busy=0 errors=0
+RTOS tick=703000 hal_tick=703003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=10 state=READY x_mm=1200 y_mm=0 waypoints=12
+TRACK mode=SIM id=10 state=TRACKING x_mm=194 y_mm=0 points=1/12 cycles=70305 max_gap_ms=15
+>> COM14 STOP
+NAV_RX accepted=10 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=14061 updates=2157 blocks=3398 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+C1 ht=7731 tc=7731 valid=2765567 scans=6213 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=70402 missed=0 faults=0 heading_cdeg=-771 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=14068 busy=0 errors=0
+RTOS tick=704000 hal_tick=704003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+NAV id=11 state=STOPPED x_mm=0 y_mm=0 waypoints=0
+TRACK mode=SIM id=11 state=STOPPED x_mm=198 y_mm=0 points=0/0 cycles=70405 max_gap_ms=15
+NAV_RX accepted=11 invalid=0 rx_faults=0 cmd_drops=0
+OLED ready=1 runs=14081 updates=2160 blocks=3409 faults=0 max_gap_ms=56 i2c_wait_us=5587 i2c_hold_us=8214
+C1 ht=7744 tc=7743 valid=2769978 scans=6223 bad=0 gaps=13 faults=0 qdrop=0 parsed_Bps=25600 max_copy_latency_us=1313 max_parse_us=4054
+IMU samples_s=100 irq=70502 missed=0 faults=0 heading_cdeg=-772 ready=1 max_gap_ms=10 max_read_us=4098 BT bytes_s=600 frames=14088 busy=0 errors=0
+RTOS tick=705000 hal_tick=705003 stack_free_bytes imu=564 lidar=1228 bt=556 report=924
+TRACK mode=SIM id=11 state=STOPPED x_mm=198 y_mm=0 points=0/0 cycles=70505 max_gap_ms=15

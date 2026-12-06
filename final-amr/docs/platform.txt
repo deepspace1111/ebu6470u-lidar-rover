@@ -1,0 +1,130 @@
+EBU6470U final-amr 平台层说明（电位器 / 急停 / IWDG / 故障上报）
+更新：2026-12-06
+适用：final-amr/firmware，target EBU6470U_AMR_F446RE
+
+
+一、电位器 ADC 调速（amr_knob.c / amr_knob.h）
+
+1. 引脚与配置的仓库依据
+   - PA0 = ADC1_IN0，12 位，单次转换，软件触发，480 周期采样
+     出处 block2-motor-control/Bsp/Src/adc_knob.c:17-20（PA0 设为 GPIO_MODE_ANALOG）
+     出处 block2-motor-control/Bsp/Src/adc_knob.c:21-37（ADC1、ADC_RESOLUTION_12B、
+           ADC_CHANNEL_0、ADC_SAMPLETIME_144CYCLES）
+   - 接线：block2-motor-control/README.md:12 “PA0（A0）| Rotation X3 OT1 | 旋钮输入”
+     供电：block2-motor-control/README.md:17 “旋钮模块由 NUCLEO 的 3.3 V 供电”
+   - 映射与死区：block2-motor-control/App/Src/control_core.c:3-9
+           （raw*1000/4095，四舍五入；≤APP_ZERO_DEADBAND 记 0）
+     死区数值：block2-motor-control/App/Inc/app_config.h:17（APP_ZERO_DEADBAND=20）
+     采样周期：block2-motor-control/App/Inc/app_config.h:13（APP_ADC_INTERVAL_MS=10）
+
+2. 本工程实现
+   - 20 ms 轮询一次，8 点滑动平均，死区 20‰，与 block2 的算法一致
+   - 默认关闭（上电 scale=1.0），命令 K 切换；关闭时轮速上限不受影响
+   - 开启后轮速上限按 cap = AMR_MAX_WHEEL_MPS * amr_knob_scale() 缩放，
+     只在 control_step() 的轮速限幅处生效；mission 内部的规划速度不变
+   - 台架指令 F（定距直行）与 C（四象限脉冲）不经过旋钮，
+     标定必须在固定速度下做，否则距离与计数不可比
+
+3. 为什么默认关闭
+   PA0 若悬空，模拟输入读数随机，若默认开启会把轮速上限随机压低甚至置零。
+   实车当前是否仍接旋钮模块未知：Block 4 的接线表
+   （block4-rtos-navigation/wiring.md:5-15）没有 PA0 条目。
+
+4. 待验证（必须实测后才可写进结论）
+   - 发 K，转旋钮，看遥测 knob= 的 raw 是否在 0..4095 之间连续变化：
+     变化 = 旋钮已接；不动 = 未接或接错，保持 K off
+   - block2-motor-control/README.md:36 只记录了当时实车“速度可以随旋钮改变”，
+     不能证明这台车现在仍接旋钮
+
+
+二、急停（amr_safety.c / amr_safety.h）
+
+1. 通道 1：板上 B1（PC13），按住 ≥1500 ms 锁存
+   依据 final-amr/firmware/App/Src/amr_board.c:190-192（PC13 输入 + 上拉）
+   依据 final-amr/firmware/App/Src/amr_board.c:290-293（amr_button_down() 低电平有效）
+   语义：短按仍是“启动/停止”切换（原行为保留），长按升级为急停锁存
+
+2. 通道 2：PA1 外接常开按钮到 GND，低电平持续 ≥60 ms 锁存
+   依据 block2-motor-control/README.md:13 “PA1（A1）| 外接常开按钮，按下时接地”
+   配置：PA1 输入 + 上拉，未接按钮时读高，不会误触发
+   待验证：Block 4 接线表没有 PA1 条目，实车当前是否接这个按钮未知
+
+3. PA1 通道的自保护
+   上电瞬间采样 PA1：若已经是低电平，判定该通道“未接或被别的信号占用”，
+   整场上电周期内忽略它，遥测 e1=0；正常上拉时 e1=1。
+   这样即使 PA1 被占用且平时为低，也不会把车锁死在急停状态。
+   若 PA1 平时为高、被外部拉低，则正常锁存，FAULT 行打印 es=ext，可据此判断接线。
+
+4. 锁存语义
+   - 锁存后：started=false、电机 hold、GO 被拒绝并回 "ESTOP: send X first"
+   - 解除只认 X 命令，回 "BT: STOP, ESTOP cleared"；R 不复位急停
+   - 遥测 es=1/0；OLED 第 8 行显示 "ESTOP  X=CLR"
+   - control_step() 在按键消抖之前就检查锁存，锁存期间不会出现单周期电机脉冲
+
+
+三、IWDG 看门狗（amr_safety.c）
+
+1. 参数与推导
+   LSI 标称 32 kHz，预分频 /32（IWDG_PR=4），重装值 2000
+   超时 = 2000 × 32 / 32000 = 2.0 s
+   LSI 实际范围 17~47 kHz，对应 1.36~3.76 s
+   全仓库此前的 IWDG 出现次数为 0，没有可沿用的先例；以上参数取自 RM0390 的
+   IWDG 章节，属于 MCU 内部事实，不涉及任何板级接线，故不违反“不许猜接线”。
+
+2. 启动时机
+   所有外设初始化完成、雷达已发 SCAN 之后才启动（amr_main.c 的 amr_wdg_start 调用），
+   初始化阶段不受看门狗约束，避免上电即复位。
+
+3. 喂狗点
+   - 主循环每轮首行
+   - bench_drive() 的 while 循环内
+   - bench_pulse() 每 10 ms
+   OLED 整屏刷新约 28 ms、IMU 单次事务 <1 ms、雷达轮询非阻塞，均远小于 2 s。
+
+4. 调试
+   置 DBGMCU_APB1_FZ 的 DBG_IWDG_STOP，挂调试器暂停时看门狗停走，不打断断点调试。
+
+5. panic() 行为
+   panic() 关中断死循环，看门狗 2 s 后复位，串口会重复打印 panic 标签。
+   这是有意的故障指示，不是缺陷。
+
+6. 复位原因
+   开机读 RCC->CSR 后立即清标志，串口打印 "RST iwdg/por/pin/sw/bor/wwdg/lpwr"，
+   遥测 rst= 同值。看到 rst=iwdg 说明上次运行被看门狗复位，先查主循环是否被长时间阻塞。
+
+
+四、故障状态上报
+
+1. 位定义（amr_safety.h）
+   0x01 ESTOP    急停锁存（按键长按或 PA1 外接按钮）
+   0x02 IMU      500 ms 内没有新的 IMU 样本
+   0x04 LIDAR    3000 ms 内没有新的雷达字节（雷达自带 1.2→2.4→4 s 重启退避，3 s 判据在其之后）
+   0x08 MISSION  mission.state == AMR_STATE_FAULT（连续 2 s 无路可走）
+   0x10 KNOB     ADC 转换等待 EOC 超时
+
+2. 遥测（每秒一行，新增字段追加在原行尾）
+   AMR st=TO_EXIT run=1 pose=1.05,1.75,0.02 icp=1 map=214 path=9 scan=24811
+       cmd=0.38,0.05 imu=1234/0 lid=482910/412/0 gaps=0 flt=0 rty=0
+       fs=0x00 knob=4095/1000 es=0 e1=1 rst=por
+   fs=0x%02x 故障位图，knob=<raw>/<permille>，es=急停锁存，e1=PA1 通道可用，rst=复位原因
+
+3. 位图变化时额外打印一行
+   FAULT fs=0x02 was=0x00 es=none
+
+4. OLED 第 8 行优先级
+   ESTOP  >  FAULT  >  RUN  >  IDLE
+
+5. 上位机兼容性
+   amr_monitor.py 按 key=value 逐 token 解析（第 19-27 行），新增字段不影响旧字段，
+   旧版脚本仍可运行。
+
+
+五、编译与验证状态
+
+- 2026-12-06 用 Keil 5.36 / AC5 编译通过：0 Error, 0 Warning
+  Program Size: Code=23656 RO-data=1256 RW-data=220 ZI-data=39860
+- 本轮改动尚未烧录：车被线缆抻住、蓝牙供电未定位，运动相关验证全部推迟
+- 不依赖实车即可确认的部分：编译通过、寄存器序列与 block2 一致、
+  看门狗超时算式、遥测字段与上位机解析兼容
+- 依赖实车才能确认的部分（待验证）：旋钮是否接、PA1 按钮是否接、
+  长按 B1 是否按预期锁存、IWDG 是否真的在 2 s 量级复位
